@@ -37,6 +37,44 @@
   border-radius: 10px;
 }
 
+.Container-about-us {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 30px;
+  padding: 30px;
+  align-items: center;
+}
+.Container-about-us img {
+  border: 1px solid rgb(0, 0, 0);
+  border-radius: 20px;
+  z-index: 10;
+  object-fit: cover;
+  clip-path: polygon(0 15%, 100% 0, 100% 100%, 0 100%);
+  transition: all 0.2s ease;
+  width: 90%;
+  height: 320px;
+  background-image: center;
+  object-position: center;
+  border-radius: 24px;
+}
+
+.Halaman-judul-about-us {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.Halaman-judul-about-us h1 {
+  font-size: 60px;
+  font-weight: 500;
+}
+
+.Halaman-judul-about-us p {
+  font-size: 20px;
+}
+
 .Kotak-1 {
   background-color: rgb(10, 10, 10);
   color: #ffffff;
@@ -64,20 +102,17 @@
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  
-  
 }
 
-.kotak-judul{
+.kotak-judul {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-top: 10px;
-
- 
 }
 
-.kotak-judul h1,h2{
+.kotak-judul h1,
+h2 {
   font-size: 30px;
   font-weight: 300;
 }
@@ -89,7 +124,6 @@
   flex-direction: row;
   align-items: center;
   justify-content: space-between;
- 
 }
 
 .Kotak-3 h1 {
@@ -122,6 +156,7 @@
 body {
   font-family: "Plus Jakarta Sans", sans-serif;
   background-color: #f2f2f2;
+  overflow-x: hidden;
 }
 
 .Halaman-Judul {
@@ -169,6 +204,104 @@ body {
   transform: scaleY(0);
   transform-origin: bottom;
   transition: all 0.2s ease;
+}
+
+.Button-about-us {
+  display: flex;
+  gap: 20px;
+  padding: 5px;
+}
+
+.Button-about-us #Sertifikasi {
+  width: 130px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(255, 251, 251);
+  border: none;
+  color: rgb(0, 0, 0);
+  font-weight: 600;
+  gap: 8px;
+  cursor: pointer;
+  border-radius: 20px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.103);
+  position: relative;
+  overflow: hidden;
+  transition-duration: 0.3s;
+}
+
+.Button-about-us #Sertifikasi::before {
+  width: 130px;
+  height: 130px;
+  position: absolute;
+  content: "";
+  background-color: rgb(251, 251, 251);
+  border-radius: 50%;
+  left: -100%;
+  top: 0;
+  transition-duration: 0.3s;
+  mix-blend-mode: difference;
+}
+.Button-about-us #Sertifikasi:hover::before {
+  transition-duration: 0.3s;
+  transform: translate(100%, -50%);
+  border-radius: 0;
+}
+
+#btn-vdieo {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  color: rgb(0, 0, 0);
+  background-color: #f7f7f7;
+  padding: 1em 2em;
+  border: none;
+  border-radius: 50px;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.103);
+}
+
+#btn-vdieo span:not(:nth-child(6)) {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  height: 30px;
+  width: 30px;
+  background-color: #0c66ed;
+  border-radius: 50%;
+  transition: 0.6s ease;
+}
+
+#btn-vdieo span:nth-child(6) {
+  position: relative;
+}
+
+#btn-vdieo span:nth-child(1) {
+  transform: translate(-3.3em, -4em);
+}
+
+#btn-vdieo span:nth-child(2) {
+  transform: translate(-6em, 1.3em);
+}
+
+#btn-vdieo span:nth-child(3) {
+  transform: translate(-0.2em, 1.8em);
+}
+
+#btn-vdieo span:nth-child(4) {
+  transform: translate(3.5em, 1.4em);
+}
+
+#btn-vdieo span:nth-child(5) {
+  transform: translate(3.5em, -3.8em);
+}
+
+#btn-vdieo:hover span:not(:nth-child(6)) {
+  transform: translate(-50%, -50%) scale(4);
+  transition: 1.5s ease;
 }
 
 .Nav-desktop a::after {
@@ -422,5 +555,310 @@ body {
     width: min(200%, 400px);
     height: 180px;
     padding: 16px;
+  }
+
+  .Container-about-us {
+    margin: 30px;
+    display: flex;
+    justify-content: flex-start;
+    padding: 20px;
+    gap: 15px;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 20px;
+  }
+
+  .Container-about-us img {
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 20px;
+    z-index: 10;
+    object-fit: cover;
+    clip-path: polygon(0 15%, 100% 0, 100% 100%, 0 100%);
+    transition: all 0.2s ease;
+  }
+
+  .Container-about-us img:hover {
+    transform: scale(1.12);
+    filter: brightness(0.85);
+  }
+
+  .Halaman-judul-about-us h1 {
+    font-size: 47px;
+    font-weight: 500;
+  }
+
+  .Halaman-judul-about-us p {
+    font-size: 20px;
+  }
+
+  .Halaman-judul-about-us {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  .Button-about-us {
+    display: flex;
+    gap: 20px;
+    padding: 5px;
+  }
+
+  .Button-about-us #Sertifikasi {
+    width: 130px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(255, 251, 251);
+    border: none;
+    color: rgb(0, 0, 0);
+    font-weight: 600;
+    gap: 8px;
+    cursor: pointer;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.103);
+    position: relative;
+    overflow: hidden;
+    transition-duration: 0.3s;
+  }
+
+  .Button-about-us #Sertifikasi::before {
+    width: 130px;
+    height: 130px;
+    position: absolute;
+    content: "";
+    background-color: rgb(251, 251, 251);
+    border-radius: 50%;
+    left: -100%;
+    top: 0;
+    transition-duration: 0.3s;
+    mix-blend-mode: difference;
+  }
+  .Button-about-us #Sertifikasi:hover::before {
+    transition-duration: 0.3s;
+    transform: translate(100%, -50%);
+    border-radius: 0;
+  }
+
+  #btn-vdieo {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+    background-color: #f7f7f7;
+    padding: 1em 2em;
+    border: none;
+    border-radius: 50px;
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.103);
+  }
+
+  #btn-vdieo span:not(:nth-child(6)) {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    height: 30px;
+    width: 30px;
+    background-color: #0c66ed;
+    border-radius: 50%;
+    transition: 0.6s ease;
+  }
+
+  #btn-vdieo span:nth-child(6) {
+    position: relative;
+  }
+
+  #btn-vdieo span:nth-child(1) {
+    transform: translate(-3.3em, -4em);
+  }
+
+  #btn-vdieo span:nth-child(2) {
+    transform: translate(-6em, 1.3em);
+  }
+
+  #btn-vdieo span:nth-child(3) {
+    transform: translate(-0.2em, 1.8em);
+  }
+
+  #btn-vdieo span:nth-child(4) {
+    transform: translate(3.5em, 1.4em);
+  }
+
+  #btn-vdieo span:nth-child(5) {
+    transform: translate(3.5em, -3.8em);
+  }
+
+  #btn-vdieo:hover span:not(:nth-child(6)) {
+    transform: translate(-50%, -50%) scale(4);
+    transition: 1.5s ease;
+  }
+}
+
+/* iPhone viewport widths: 320px to 480px. */
+@media only screen and (min-width: 320px) and (max-width: 480px) {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    min-width: 320px;
+    width: 100%;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .Container1 {
+    top: 8px;
+    left: 10px;
+    right: auto;
+    width: calc(100% - 20px);
+    max-width: none;
+    margin: 0;
+    padding: 6px 9px;
+    gap: 8px;
+    justify-content: space-between;
+  }
+
+  .Halaman-Judul {
+    min-width: 0;
+    gap: 5px;
+  }
+
+  .Halaman-Judul img {
+    width: 40px;
+    height: 40px;
+    flex: 0 0 40px;
+    object-fit: contain;
+  }
+
+  .Halaman-Judul h1 {
+    font-size: clamp(0.9rem, 4.2vw, 1.05rem);
+    white-space: nowrap;
+  }
+
+  #Button-nav {
+    flex: 0 0 auto;
+    margin: 0;
+    padding: 9px 11px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+
+  .Hero {
+    position: relative;
+  }
+
+  .container-hero {
+    width: calc(100% - 12px);
+    min-height: clamp(430px, 68vh, 540px);
+    min-height: clamp(430px, 68svh, 540px);
+    margin: 82px auto 20px;
+    padding: 20px;
+    border-radius: 20px;
+    background-position: 62% center;
+  }
+
+  .Hero-Judul {
+    top: clamp(125px, 22vh, 170px);
+    top: clamp(125px, 22svh, 170px);
+    left: 6%;
+    right: 6%;
+    gap: 12px;
+  }
+
+  .Hero-Judul h1 {
+    font-size: clamp(1.2rem, 5.8vw, 1.55rem);
+    line-height: 1.25;
+  }
+
+  .Hero-Judul p {
+    font-size: clamp(0.85rem, 3.8vw, 1rem);
+    line-height: 1.5;
+  }
+
+  .button-hero {
+    top: clamp(310px, 54vh, 360px);
+    top: clamp(310px, 54svh, 360px);
+    left: 6%;
+    right: 6%;
+    gap: 10px;
+  }
+
+  .Kumpulan-grid {
+    width: calc(100% - 32px);
+    margin: 0 auto;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .kotak {
+    width: 100%;
+    max-width: 400px;
+    min-width: 0;
+    min-height: 150px;
+    height: auto;
+    padding: 16px;
+  }
+
+  .Kotak-1 {
+    min-height: 180px;
+    padding: 20px;
+  }
+
+  .Kotak-1 h1 {
+    font-size: 2rem;
+  }
+
+  .kotak-judul h1,
+  .kotak-judul h2 {
+    font-size: clamp(1.25rem, 6vw, 1.7rem);
+  }
+
+  .Kotak-3 h2 {
+    font-size: clamp(1.6rem, 8vw, 2rem);
+  }
+
+  .Container-about-us {
+    width: calc(100% - 32px);
+    margin: 32px auto;
+    padding: 0;
+    gap: 16px;
+  }
+
+  .Halaman-judul-about-us h1 {
+    font-size: clamp(2rem, 9vw, 2.5rem);
+    line-height: 1.15;
+  }
+
+  .Halaman-judul-about-us p {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .Button-about-us {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0;
+  }
+
+  .Button-about-us #Sertifikasi {
+    width: auto;
+    min-height: 40px;
+    padding: 0 14px;
+  }
+
+  .Container-about-us img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    align-self: stretch;
   }
 }
