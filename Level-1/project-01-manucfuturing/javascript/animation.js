@@ -32,12 +32,16 @@
   document.head.appendChild(animationStyles);
 
   const revealSelector = [
-    ".Halaman-Judul img",
-    ".Halaman-Judul h1",
+    ".Halaman-Judul > *",
     ".Nav-desktop li",
+    ".Nav-hanpone li",
     "#Tombol-Masuk",
     ".Hero-Judul > *",
     ".button-hero > *",
+    ".Kumpulan-grid > *",
+    "section:not(.Hero):not(.feauters) > *",
+    "article",
+    "footer > *",
     "[data-scroll-reveal]",
   ].join(",");
 
@@ -89,3 +93,22 @@
 
   contentObserver.observe(document.body, { childList: true, subtree: true });
 })();
+
+
+const semuaAngka = document.querySelectorAll('.angka');
+
+semuaAngka.forEach((el) => {
+  const target = Number(el.getAttribute('data-target'));
+  let hitung = 0;
+  const kecepatan = target / 60; 
+
+  const jalaninAngka = setInterval(() => {
+    hitung += kecepatan;
+    if (hitung >= target) {
+      el.textContent = target + '+';
+      clearInterval(jalaninAngka);
+    } else {
+      el.textContent = Math.floor(hitung) + '+';
+    }
+  }, 30);
+});
