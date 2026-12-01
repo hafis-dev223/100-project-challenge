@@ -8,3 +8,9 @@ NavButton.addEventListener("click", function () {
     Nav_hanhone.classList.add("Aktif");
   }
 });
+
+Nav_hanhone.addEventListener("click", function (event) {
+  if (event.target.tagName === "A") {
+    Nav_hanhone.classList.remove("Aktif");
+  }
+});
