@@ -1,0 +1,32 @@
+.halaman-judul h1 {
+  font-family: "Grand Hotel", cursive;
+  font-size: 45px;
+  font-weight: 600;
+  letter-spacing: 5px;
+}
+
+.Nav-Mobile ul {
+  border-top: 1px solid #dbdbdb;
+  background-color: #ffff;
+}
+
+li a svg {
+  border: 1px solid transparent;
+  border-radius: 50px;
+  transition: all 0.2s ease;
+  padding: 4px 5px;
+  color: rgb(255, 251, 251);
+}
+
+li a svg:hover {
+  transform: scaleX(1.1);
+  border-color: transparent;
+  background-color: rgb(220, 226, 241);
+}
+
+.storie-trea {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 15px;
+}
+
+

@@ -1,0 +1,58 @@
+.halaman-judul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.container-nav-mobile {
+  position: fixed;
+
+  padding: 20px;
+  width: 100%;
+  bottom: 0;
+
+  right: 0;
+  left: 0;
+  padding: 12px 4px;
+  z-index: 100%;
+}
+
+.Nav-Mobile ul {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  padding: 10px 15px;
+  height: 30%;
+  width: 100%;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.Halaman-article img {
+  height: 80px;
+  object-fit: cover;
+  object-position: center;
+  background-repeat: repeat;
+  border-radius: 50px;
+  border: 1px solid rgb(246, 246, 246);
+  box-shadow: 0 1px 5px rgb(190, 189, 189);
+}
+
+.container-stories {
+  display: flex;
+  flex-direction: row;
+  padding: 15px;
+  gap: 30px;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.Halaman-article{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-direction: column;
+}
+
