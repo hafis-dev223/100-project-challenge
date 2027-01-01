@@ -1,0 +1,5 @@
+.Halaman-Judul {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+}
