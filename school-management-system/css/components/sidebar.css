@@ -10,21 +10,72 @@
   min-height: 95vh;
   border: 1px solid;
   border-radius: 30px;
-  background-color: black;
+  color: var(--Text-link, #e6e3e3);
+  background-color: var(--bg-Sidebar);
   transition: width 0.3s ease;
 }
 
 .Sidebar.active {
   width: 240px;
-  align-items: flex-start; 
+  align-items: flex-start;
 }
 
 .Halaman-Judul-button {
   display: flex;
   align-items: center;
   gap: 10px;
+}
+.profile-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #e6e3e3;
+  font-weight: 600;
+  background-color: var(--bg-icon);
+  flex-shrink: 0;
+}
 
+.Sidebar-profile {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-top: auto;
+}
+
+.Sidebar.active .Sidebar-profile {
+  flex-direction: row;
+  gap: 12px;
+  width: 100%;
+}
+
+.profile-info {
+  display: none;
+  flex-direction: column;
  
+}
+
+.Sidebar.active .profile-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.Sidebar.active .profile-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.Sidebar-profile {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-top: auto;
 }
 
 li a i {
@@ -33,14 +84,9 @@ li a i {
   flex-shrink: 0;
 }
 
-.Sidebar-profile {
-  display: none;
-  flex-direction: column;
-  margin-top: auto;
-}
 
-li a{
-    display: flex;
+li a {
+  display: flex;
   align-items: center;
   gap: 12px;
   text-decoration: none;
@@ -57,14 +103,15 @@ nav ul {
   justify-content: center;
 }
 
+
 .nav-text {
   display: none;
-  transition: opacity 0.2s ease, width 0.3s ease;
+  transition:
+    opacity 0.2s ease,
+    width 0.3s ease;
 
   overflow: hidden;
   white-space: nowrap;
- 
-  
 }
 
 .Sidebar.active .nav-text {
